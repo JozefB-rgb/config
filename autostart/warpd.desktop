@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Exec=/usr/local/bin/warpd
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
+Name=warpd
+Comment=Keyboard-driven mouse control
